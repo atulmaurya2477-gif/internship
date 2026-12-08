@@ -1,44 +1,67 @@
 # Internship Learning Repository
 
-**A collection of programming exercises, practical implementations, and learning materials completed during my internship.**
-
----
+A collection of Java programs, web-development exercises, database examples, and mini-projects completed during my internship.
 
 ## Overview
 
-This repository documents my learning journey during my internship. It contains source code, practical exercises, and examples organized by day to make the work easy to navigate and review.
+This repository contains practical work organized by internship day, along with larger projects. It covers Java programming, Servlets, JSP, jQuery, JDBC, database connectivity, and basic computer networking.
 
-The repository is intended to serve as a record of the concepts I have studied and practiced throughout the internship.
+## Repository Contents
+
+| Folder | Current contents |
+|---|---|
+| `Day_1` | Java console-based **Library Management System** mini-project. |
+| `Day_2` | **BookStore** web application using Java Servlets, HTML, sessions, cookies, filters, listeners, and a shopping cart; also includes Servlet practice programs covering login, lifecycle, filters, listeners, cookies, request dispatching, session/context/config, and URL rewriting. |
+| `Day_3` | JSP and Servlet examples, including JSP scripting elements, directives, implicit objects, Expression Language (EL), JSTL, JavaBeans, custom tags, forms, and student-related applications. |
+| `Day_4` | jQuery examples covering selectors, events, effects, animations, DOM manipulation, traversal, AJAX, form validation, and a small mini-project. |
+| `Day_5_and_Day_6` | JDBC programs covering database connections, CRUD operations, metadata, data types, batch processing, execution methods, exceptions, transactions, savepoints, and updatable result sets. Also includes a student database exercise and a JDBC-based banking mini-project. |
+| `cn` | Computer networking programs using Java, including TCP and UDP client-server examples, URL and URLConnection examples, and a simple chat mini-project. |
+| `CourseRegistrationSystem` | A web-based student course registration and management application using Java, Servlets, JSP, Maven, and an H2 file database. Includes student registration/login, course browsing and registration, seat availability, and administrator course/dashboard pages. |
+
+## Technologies and Concepts
+
+- **Java** – Core programming, object-oriented concepts, and console applications
+- **Jakarta Servlets** – Request handling, sessions, cookies, filters, and listeners
+- **JSP** – Server-side pages, EL, JSTL, JavaBeans, and custom tags
+- **HTML, CSS, JavaScript, and jQuery** – Web page structure, styling, and client-side interactions
+- **JDBC and SQL** – Database connectivity, queries, CRUD operations, and transactions
+- **Maven** – Java project dependency and build management
+- **Computer Networking** – TCP, UDP, sockets, and URL connections
+- **H2 / MySQL** – Relational database practice and application data storage
+
+## Running the Projects
+
+Each project may have different setup requirements. Check the README or project files inside its folder for specific instructions.
+
+Common tools used across the repository include:
+
+- JDK (some web projects require JDK 17 or newer)
+- Apache Maven
+- Apache Tomcat 10.1+ for applicable Servlet/JSP web applications
+- A supported database where required by the individual JDBC project
 
 ## Repository Structure
 
-| Folder | Description |
-|---|---|
-| `Day_1` | Initial programming concepts and practical exercises |
-| `Day_2` | Programming examples and practice exercises |
-| `Day_3` | JSP concepts and practical implementations |
-| `Day_4` | Additional programming concepts and examples |
-| `Day_5_and_Day_6` | Further practical exercises and learning materials |
-| `CourseRegistrationSystem` | Executable Day 1-6 course registration mini project |
-
-## Technologies & Concepts
-
-- **Java** – Programming fundamentals and practical exercises
-- **JSP (JavaServer Pages)** – Server-side web development concepts
-- **HTML** – Basic web page structure
-- **Programming Fundamentals** – Logic building and problem-solving
+```text
+internship/
+├── CourseRegistrationSystem/
+├── Day_1/
+├── Day_2/
+├── Day_3/
+├── Day_4/
+├── Day_5_and_Day_6/
+├── cn/
+├── .gitignore
+└── README.md
+```
 
 ## Learning Objectives
 
-- Strengthen programming fundamentals.
-- Understand Java and web development concepts.
-- Practice writing and organizing source code.
-- Improve logical thinking and problem-solving skills.
-- Gain practical experience through coding exercises.
-
-## Progress & Updates
-
-This repository will be updated as I complete additional exercises, explore new concepts, and improve my existing implementations.
+- Build a strong foundation in Java programming.
+- Practice developing dynamic web applications.
+- Understand database connectivity and SQL operations.
+- Learn client-server communication and networking fundamentals.
+- Apply concepts through practical exercises and mini-projects.
 
 ## Author
 
@@ -48,4 +71,4 @@ GitHub: [@atulmaurya2477-gif](https://github.com/atulmaurya2477-gif)
 
 ---
 
-*Maintained as part of my internship learning and practical development journey.*
+This repository is maintained as a record of my internship learning, practical exercises, and project development.

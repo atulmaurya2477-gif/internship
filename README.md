@@ -19,6 +19,7 @@ The repository is intended to serve as a record of the concepts I have studied a
 | `Day_3` | JSP concepts and practical implementations |
 | `Day_4` | Additional programming concepts and examples |
 | `Day_5_and_Day_6` | Further practical exercises and learning materials |
+| `CourseRegistrationSystem` | Executable Day 1-6 course registration mini project |
 
 ## Technologies & Concepts
 
